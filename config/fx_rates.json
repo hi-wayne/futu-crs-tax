@@ -1,0 +1,33 @@
+{
+  "_说明": "每个纳税年度最后一个交易日（12-31 非工作日取当年最后公布日）中国外汇交易中心受权公布的人民币汇率中间价（个税法实施条例第32条；财税公告2020年第3号第十二条）。新增年度由 scripts/fetch_fx.py 从官方接口自动获取；用 --verify 可逐年与官方复核。2021-2025 已复核一致。",
+  "2021": {
+    "date": "2021-12-31",
+    "USD_CNY": 6.3757,
+    "HKD_CNY": 0.8176,
+    "source": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125217/125925/4436283/index.html"
+  },
+  "2022": {
+    "date": "2022-12-30",
+    "USD_CNY": 6.9646,
+    "HKD_CNY": 0.89327,
+    "source": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125217/125925/4750347/index.html"
+  },
+  "2023": {
+    "date": "2023-12-29",
+    "USD_CNY": 7.0827,
+    "HKD_CNY": 0.90622,
+    "source": "http://www.pbc.gov.cn/zhengcehuobisi/125207/125217/125925/5184576/index.html"
+  },
+  "2024": {
+    "date": "2024-12-31",
+    "USD_CNY": 7.1884,
+    "HKD_CNY": 0.92604,
+    "source": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125217/125925/5548334/index.html"
+  },
+  "2025": {
+    "date": "2025-12-31",
+    "USD_CNY": 7.0288,
+    "HKD_CNY": 0.90322,
+    "source": "https://www.chinamoney.org.cn/chinese/ccprnoticecontent/index.html?searchDate=2025-12-31"
+  }
+}

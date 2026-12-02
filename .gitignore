@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+out/
+output/
+*.xlsx
+*.xls
+*.pdf
+adjustments.json
+.DS_Store
