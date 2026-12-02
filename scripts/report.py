@@ -1,4 +1,4 @@
-"""基于 engine 结果生成：表1(交易及其他投资所得) / 表2(股息红利利息) / 税额测算 / 核对 / 汇率说明。
+"""基于 engine 结果生成：表1(境外财产转让所得) / 表2(境外利息、股息、红利所得) / 税额测算 / 核对 / 汇率说明。
 
 单位统一为美元；港币按“年末人民币中间价交叉”折美元：USD/HKD = USD_CNY ÷ HKD_CNY。
 """
@@ -222,7 +222,7 @@ class Report:
             for k in p2x:
                 pos, neg = self.extra_value(y, k, '二')
                 r2[k] = pos
-                if neg: oth.append(dict(年份=y, 项目=f'{k}亏损', 金额=neg, 说明='股息红利利息所得不得以亏损冲抵，单独列示，未计入两表'))
+                if neg: oth.append(dict(年份=y, 项目=f'{k}亏损', 金额=neg, 说明='利息、股息、红利所得不得以亏损冲抵，单独列示，未计入两表'))
             r2['税前合计'] = sum(v for kk, v in r2.items() if kk != '年份')
             r2['境外已扣税(含退税冲回)'] = self.cash_sum(y, '股息预扣税')
             r2['减:买债垫付应计利息'] = -sum(a['value'] for a in self.adj_amt if a['income_year'] == y and a['type'] == 'bond_accrued_interest')
